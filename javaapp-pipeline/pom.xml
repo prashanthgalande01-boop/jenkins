@@ -6,7 +6,7 @@
 
     <groupId>com.artisantek</groupId>
     <artifactId>artisantek-app</artifactId>
-    <version></version>
+    <version>1.0</version>
     <packaging>war</packaging>
 
     <name>ArtisanTek Java Sample</name>
